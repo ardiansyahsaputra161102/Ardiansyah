@@ -1,0 +1,6 @@
+{
+  "name": "SaveMoney Pro",
+  "description": "Aplikasi Manajemen Keuangan Pribadi 100% Offline dengan Multi-Wallet, Budgeting, Target Tabungan, Tagihan Rutin, Kalender Finansial, Laporan CSV, dan Backup/Restore JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
